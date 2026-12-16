@@ -1,6 +1,6 @@
 {
-  "version": "0.3.6",
-  "url": "https://github.com/hpmediaoffifical/hp-vietkey-releases/releases/download/mac-v0.3.6/HPVietKey-mac-0.3.6.zip",
-  "sha256": "7fbe4a100f1ef5c84252a981decb17b76784be0396dbe9b4ada5031f26a0efb0",
-  "notes": "- Sửa lỗi: gõ \"obs\" bị tự sửa thành \"bó\" (bộ gõ tưởng gõ ngược thứ tự phím). Tên phần mềm giờ được giữ nguyên như đã gõ: obs, streamlabs, twitch, bigo, douyin, capcut, vmix, messenger, maya, avast, eset, nox, momo, nginx, mongo, wps. Không thêm rust, gif, hdd, rar vì đó cũng là cách gõ \"rút\", \"gì\", \"hđ\", \"rả\".\n- Tự sửa nhầm một từ, bấm Backspace ngay sau đó hai lần với cùng một từ thì HP VietKey nhớ từ đó và không sửa nữa."
+  "version": "0.3.7",
+  "url": "https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.7/HPVietKey-mac-0.3.7.zip",
+  "sha256": "b6bfde0ef65c22af431c241af01a5b4f854ed3be7abdc55ea8167a17d5b5735e",
+  "notes": "- Sửa lỗi gõ sai dấu khi điều khiển máy khác qua TeamViewer, AnyDesk... (\"nhìn chung là\" ra \"nìn chung à\"): máy kia đã bỏ dấu xong, máy này đang ở chế độ E lại tự sửa thêm lần nữa khi bấm dấu cách. Giờ trong cửa sổ điều khiển máy khác (TeamViewer, AnyDesk, RustDesk, Windows App, Chia sẻ màn hình, Parallels...), chế độ E gửi nguyên phím đã gõ. Chỉ cần cập nhật trên máy đang ngồi gõ."
 }
