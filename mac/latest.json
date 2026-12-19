@@ -1,6 +1,6 @@
 {
-  "version": "0.3.10",
-  "url": "https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.10/HPVietKey-mac-0.3.10.zip",
-  "sha256": "b83263877fbfa85e1c00ffbb03e5ac05a64a7f5cac97eca2ff336f9e00ede4ec",
-  "notes": "- Chữ cái đầu tiên giờ chỉ được tự viết hoa trong ô soạn nhiều dòng (tin nhắn, bài đăng, Ghi chú, văn bản). Ô một dòng như tài khoản, mật khẩu, tìm kiếm, địa chỉ web, mã OTP giữ nguyên chữ đã gõ, và khi ô mật khẩu đang nhận phím thì không bao giờ viết hoa, nên nhập mật khẩu không còn bị viết hoa chữ đầu. Sau dấu chấm và sau Enter vẫn viết hoa như cũ."
+  "version": "0.3.11",
+  "url": "https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.11/HPVietKey-mac-0.3.11.zip",
+  "sha256": "ef2aa754195c24ca3038ad16f5e4fed424fb5fc9a5b056a9a941e522411bef75",
+  "notes": "- Thêm mục \"Viết hoa chữ cái đầu tiên khi gõ\" trong menu, tách riêng với viết hoa sau dấu chấm và khi xuống dòng: Tắt, Chỉ ô soạn nhiều dòng (mặc định, như bản 0.3.10), hoặc Mọi ô kể cả ô một dòng. Ai đã tắt viết hoa đầu câu ở bản trước thì chữ đầu tiên cũng giữ tắt.\n- Giữ Shift khi gõ chữ cái đầu tiên mà lẽ ra được tự viết hoa thì ra chữ thường, ví dụ khi gõ mật khẩu. Sau dấu chấm và khi xuống dòng, Shift vẫn ra chữ hoa như bình thường."
 }
