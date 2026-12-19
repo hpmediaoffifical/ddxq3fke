@@ -1,6 +1,6 @@
 {
-  "version": "0.3.9",
-  "url": "https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.9/HPVietKey-mac-0.3.9.zip",
-  "sha256": "bd566a6bc0070f6d0e30f7e1c921c5914dfddaba588cee8935c86da5e1446783",
-  "notes": "- Sửa lỗi dính chữ khi xóa: gõ nhầm một chữ, bấm Backspace nhanh lỡ xóa luôn dấu cách, rồi gõ lại thì chữ mới dính vào chữ trước và cả hai bị đổi thành phím gõ (\"gõ chữ cái\" ra \"gõ chuwxcasi\"). Giờ chữ trước giữ nguyên, chữ mới vẫn được bỏ dấu bình thường (\"chữcái\"); chỉ cần thêm dấu cách còn thiếu.\n- Zalo, Messenger, Telegram, WhatsApp, Viber, Discord, Slack, Teams, LINE, Signal...: chữ cái đầu tiên của tin nhắn giờ được viết hoa cả khi ứng dụng không cho HP VietKey xem vị trí con trỏ. Trong các ứng dụng này, chữ đầu tiên gõ sau khi mở ứng dụng hoặc bấm chuột vào ô soạn tin được viết hoa; sau khi bấm Backspace thì không đoán."
+  "version": "0.3.10",
+  "url": "https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.10/HPVietKey-mac-0.3.10.zip",
+  "sha256": "b83263877fbfa85e1c00ffbb03e5ac05a64a7f5cac97eca2ff336f9e00ede4ec",
+  "notes": "- Chữ cái đầu tiên giờ chỉ được tự viết hoa trong ô soạn nhiều dòng (tin nhắn, bài đăng, Ghi chú, văn bản). Ô một dòng như tài khoản, mật khẩu, tìm kiếm, địa chỉ web, mã OTP giữ nguyên chữ đã gõ, và khi ô mật khẩu đang nhận phím thì không bao giờ viết hoa, nên nhập mật khẩu không còn bị viết hoa chữ đầu. Sau dấu chấm và sau Enter vẫn viết hoa như cũ."
 }
