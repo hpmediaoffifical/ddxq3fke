@@ -3,7 +3,7 @@
 Bộ gõ tiếng Việt Telex cho Windows 10 / 11, và macOS (bản thử nghiệm). Một file cài đặt nhỏ gọn, không cần cài thêm gì.
 
 - **Windows:** [tải bản mới nhất](https://github.com/hpmediaoffifical/ddxq3fke/releases/latest)
-- **macOS (thử nghiệm):** [tải bản mới nhất](https://github.com/hpmediaoffifical/ddxq3fke/releases) (mục "HP VietKey cho macOS" trên cùng)
+- **macOS (thử nghiệm):** [tải bản 0.3.12](https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.12/HPVietKey-mac-0.3.12.dmg) ([ghi chú bản này](https://github.com/hpmediaoffifical/ddxq3fke/releases/tag/mac-v0.3.12))
 
 - **Tác giả:** Nguyễn Hoàng Phụng ([Facebook](https://www.facebook.com/hoangphung.nguyen1809/))
 - **Nhà phát triển:** HP Media ([hpvn.media](https://hpvn.media/))
@@ -22,7 +22,7 @@ File chưa được ký số nên Windows SmartScreen có thể hiện "Windows 
 
 Cần macOS 12 trở lên, chạy trên cả chip Apple và Intel.
 
-1. Tải file `HPVietKey-mac-<phiên bản>.dmg` ở [trang phát hành](https://github.com/hpmediaoffifical/ddxq3fke/releases) (mục "HP VietKey cho macOS" trên cùng), mở ra và kéo **HP VietKey** vào **Applications**.
+1. Tải file [`HPVietKey-mac-0.3.12.dmg`](https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.12/HPVietKey-mac-0.3.12.dmg), mở ra, mở **HP VietKey** và bấm **Cài đặt** (hoặc kéo **HP VietKey** vào **Applications**).
 2. Mở HP VietKey. Ứng dụng đã được ký và Apple công chứng nên mở được ngay.
 3. Cấp quyền **Trợ năng** (Accessibility) khi được hỏi. Biểu tượng trên thanh menu đổi từ `!` sang `V` là gõ được.
 4. Phím chuyển Việt / Anh: `Control + Shift`.
