@@ -1,6 +1,6 @@
 {
-  "version": "0.3.12",
-  "url": "https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.12/HPVietKey-mac-0.3.12.zip",
-  "sha256": "5a9a8d44781b70274c28c25401f0d042670489073f79ef461f5aea84eaccaf84",
-  "notes": "- Bộ cài gọn hơn: bỏ file \"Đọc trước khi cài\" trong file dmg. Mở HP VietKey trong file dmg, bấm \"Cài đặt\", rồi cấp quyền Trợ năng khi được hỏi. Cách gõ không thay đổi."
+  "version": "0.3.13",
+  "url": "https://github.com/hpmediaoffifical/ddxq3fke/releases/download/mac-v0.3.13/HPVietKey-mac-0.3.13.zip",
+  "sha256": "397c879d4c6c4c5fcd218113134035092eccd3b517c0c7fc906725f601fb50f0",
+  "notes": "- Sửa lỗi đang gõ dở, ngừng một lúc rồi gõ tiếp thì chữ giữa câu tự viết hoa (\"chặng\" ra \"chặnG\", \"ở cty vì\" ra \"ở cty Vì\"), hay gặp trong Zalo và các ứng dụng chat. HP VietKey không còn đoán đầu tin nhắn: chỉ viết hoa khi biết chắc.\n- Menu có mục bật / tắt \"Tự viết hoa chữ cái đầu dòng\", mặc định tắt: chữ đầu tiên khi bắt đầu gõ và sau khi xuống dòng ra đúng như bạn gõ, giữ Shift để viết hoa. Máy đang dùng bản cũ cũng được chuyển sang tắt một lần khi cập nhật (trừ khi đã chọn \"Mọi ô\"); cần thì bật lại trong menu.\n- Sau dấu chấm, chấm hỏi, chấm than kèm dấu cách vẫn tự viết hoa như cũ, và có nút bật / tắt riêng."
 }
